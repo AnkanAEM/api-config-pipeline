@@ -1,0 +1,8 @@
+kind: "API"
+version: "1.0"
+metadata:
+    envTypes: ["dev", "stage", "prod"]
+data:
+    allowedClientIDs:
+        author:
+        - b1459834423449ccb6955fe933812ba5
